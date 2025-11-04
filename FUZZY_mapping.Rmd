@@ -1,0 +1,25 @@
+---
+title: "Fuzzy_mapping"
+author: "Cale"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+```{r}
+full_data <- read.csv("/Users/caleellingson/Desktop/P.R.I.N/Proposal_for_fuzzy_mapping/Data/student_study_habits_correlated_with_id.csv")
+
+
+<- full_data |> mutate(binary_responses = recode(good_grades, 1
+  
+  
+))
+
+```
+
+
+
